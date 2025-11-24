@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hola pequeña Yare</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url('./Yareee.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            background-color: #000; /* Fondo de respaldo */
+        }
+        
+        .container {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 80%;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            color: #ffccd5;
+        }
+        
+        button {
+            background-color: #ff5c8d;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            margin-bottom: 20px;
+        }
+        
+        button:hover {
+            background-color: #ff347f;
+            transform: scale(1.05);
+        }
+        
+        .reasons {
+            display: none;
+            margin-top: 20px;
+            text-align: left;
+            font-size: 1.3em;
+        }
+        
+        .reasons li {
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+        }
+        
+        .heart {
+            color: #ff5c8d;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hola pequeña Yare <span class="heart">❤️</span></h1>
+        <button onclick="showReasons()">Click para 3 razones por las cuales me gustas</button>
+        <div id="reasons" class="reasons">
+            <ol>
+                <li>Me caes muy bien</li>
+                <li>Estás guapísima</li>
+                <li>Eres tú</li>
+            </ol>
+        </div>
+    </div>
+
+    <script>
+        function showReasons() {
+            const reasonsElement = document.getElementById('reasons');
+            reasonsElement.style.display = 'block';
+            
+            // Cambiar el texto del botón después de hacer clic
+            const button = document.querySelector('button');
+            button.textContent = '¡Gracias por ser tú!';
+            button.disabled = true;
+        }
+    </script>
+</body>
+</html>
